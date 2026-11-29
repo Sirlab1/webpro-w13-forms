@@ -203,3 +203,9 @@ h2:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Study guide exercises */
+.exercises { display: grid; gap: 1.25rem; max-width: 38rem; }
+.exercises .panel h2 { margin-bottom: 1rem; }
+.counter { color: var(--muted); font-size: 0.9rem; }
+.counter.low { color: var(--danger); font-weight: 700; }

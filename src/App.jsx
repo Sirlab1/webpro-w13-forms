@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import ProfileEditor from './components/ProfileEditor';
 import RegistrationWizard from './components/RegistrationWizard';
+import StudyGuideExercises from './components/StudyGuideExercises';
 
 const VIEWS = [
   { id: 'profile', label: 'Student profile editor', Component: ProfileEditor },
   { id: 'wizard', label: 'Multi-step registration', Component: RegistrationWizard },
+  { id: 'exercises', label: 'Study guide exercises', Component: StudyGuideExercises },
 ];
 
 export default function App() {
