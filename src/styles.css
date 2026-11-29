@@ -76,6 +76,7 @@ h2:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 .field label, .radio-group legend { font-weight: 600; font-size: 0.95rem; }
 .req { color: var(--danger); }
 
+.field input:not([type]),
 .field input[type="text"],
 .field input[type="email"],
 .field input[type="password"],
@@ -209,3 +210,5 @@ h2:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 .exercises .panel h2 { margin-bottom: 1rem; }
 .counter { color: var(--muted); font-size: 0.9rem; }
 .counter.low { color: var(--danger); font-weight: 700; }
+
+.summary pre { margin: 0; overflow-x: auto; font-size: 0.9rem; }
